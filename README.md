@@ -1,10 +1,20 @@
-# Gut Microbiome Analysis using 16S rRNA Amplicon Sequencing
+🔬 In-silico Gut Microbiome Profiling using 16S rRNA Amplicon Sequencing (QIIME2 + Bash)
+This project is part of my 6-month B.Tech Biotechnology dissertation focused on metagenomics analysis of human gut microbiome samples using 16S rRNA amplicon sequencing. The pipeline uses open-source tools like QIIME2, DADA2, and Bash scripting to automate microbiome data analysis and extract ecological insights.
 
-This repository contains the QIIME2 workflow and Bash scripts used for a 6-month B.Tech project on human gut microbiome analysis using 16S amplicon sequencing data.
+The analysis includes:
 
-## Structure
-- `scripts/`: Bash script for QIIME2 workflow
-- `data/`: SRA accession list
-- `metadata/`: Manifest and metadata files (to be added)
-- `report/`: Final project report (to be added)
-- `environment.yml`: Conda environment for reproducibility
+Downloading public gut microbiome datasets from NCBI-SRA
+
+ASV-based denoising using DADA2
+
+Phylogenetic tree construction with MAFFT and FastTree
+
+Alpha and beta diversity analysis
+
+Taxonomic classification using the SILVA database
+
+Workflow automation with Bash scripting
+
+💻 Skills demonstrated: Bioinformatics, Command-line tools, Linux, Data visualization, Microbial ecology
+
+📂 Tools used: QIIME2 · Bash · SRA Toolkit · SILVA DB · MAFFT · FastTree · Conda
