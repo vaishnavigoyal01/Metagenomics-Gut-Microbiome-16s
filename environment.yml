@@ -1,0 +1,13 @@
+name: qiime2-16S
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - qiime2=2024.2
+  - sra-tools
+  - fastqc
+  - mafft
+  - fasttree
+  - wget
+  - pandas
